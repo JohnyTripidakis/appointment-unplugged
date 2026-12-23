@@ -1,4 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://johnytripidakis.github.io/appointment-unplugged/</loc><lastmod>2026-12-18</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://johnytripidakis.github.io/appointment-unplugged/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://johnytripidakis.github.io/appointment-unplugged/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://johnytripidakis.github.io/appointment-unplugged/el/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://johnytripidakis.github.io/appointment-unplugged/"/>
+  </url>
+  <url>
+    <loc>https://johnytripidakis.github.io/appointment-unplugged/el/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://johnytripidakis.github.io/appointment-unplugged/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://johnytripidakis.github.io/appointment-unplugged/el/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://johnytripidakis.github.io/appointment-unplugged/"/>
+  </url>
 </urlset>
